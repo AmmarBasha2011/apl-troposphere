@@ -1,0 +1,20 @@
+{
+  "name": "troposphere",
+  "package": "troposphere",
+  "version": "1.0.0",
+  "title": "مكتبة troposphere — قوالب CloudFormation للغة APL",
+  "description": "قوالب CloudFormation. كلمات عربية للغة APL تلف حزمة troposphere.",
+  "entry": "troposphere_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "troposphere"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "troposphere"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-troposphere"
+}
